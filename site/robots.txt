@@ -1,0 +1,6 @@
+# Army of One Studio — crawler rules.
+# This file is not access control: anything published on the site is public.
+User-agent: *
+Allow: /
+
+Sitemap: https://armyofonestudio.com/sitemap.xml

@@ -1,0 +1,40 @@
+# Army of One Studio — local protection rules (Phase 6.1, 2026-11-29)
+# NOTE: .gitignore does NOT protect files already tracked or present in Git history.
+
+# Internal documentation: private, never commit to this public repository
+/docs/
+
+# Local private area: asset staging, backups, originals (never commit)
+/_private/
+
+# Original/master artwork kept out of the public repository
+/Army of One Studio Mascot Logo.png
+*.psd
+*.psb
+*.zip
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Phase 7.3A (2026-11-30): extra guards against committing masters, project files and secrets.
+# Conservative: none of these types is used by site/. Already-tracked files are not affected.
+*.c4d
+*.aep
+*.aepx
+*.prproj
+*.kra
+*.xcf
+*.tif
+*.tiff
+*.exr
+*.raw
+*.7z
+*.rar
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks

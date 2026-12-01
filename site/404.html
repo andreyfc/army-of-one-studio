@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Army of One Studio</title>
+  <meta name="description" content="This page doesn't exist or may have moved.">
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <style>
+    /* 404 only (lot 6.8): compact World Window, mascot and a discreet 404 badge. */
+    .notfound { padding-block: var(--space-5) var(--space-7); }
+    .notfound__inner { grid-template-columns: 1fr; gap: var(--space-4); padding: var(--space-5) var(--space-4); }
+    .notfound__media { display: flex; align-items: center; justify-content: center; gap: var(--space-4); }
+    .notfound__media img { width: 88px; height: auto; filter: drop-shadow(0 10px 14px rgb(0 0 0 / .3)); }
+    .notfound__code {
+      margin: 0; padding: 2px 14px; border-radius: var(--radius-pill); background: rgb(26 16 48 / .85);
+      color: var(--aos-sun); font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; line-height: 1.3; letter-spacing: .04em;
+    }
+    .notfound .window__plate { padding: var(--space-4) var(--space-5) var(--space-5); }
+    .notfound h1, .notfound h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem); }
+    .site-footer__bottom p { overflow-wrap: anywhere; min-width: 0; }
+    @media (min-width: 900px) {
+      .notfound { padding-block: var(--space-7) var(--space-8); }
+      .notfound__inner { grid-template-columns: minmax(160px, 220px) 1fr 1fr; align-items: stretch; gap: var(--space-5); padding: var(--space-7) var(--space-6); }
+      .notfound__media { flex-direction: column; }
+      .notfound__media img { width: 150px; }
+    }
+  </style>
+  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/icons/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="/">
+        <img src="/assets/img/studio/studio-logo-336.webp"
+             srcset="/assets/img/studio/studio-logo-336.webp 336w, /assets/img/studio/studio-logo-672.webp 672w"
+             sizes="142px" width="336" height="142" alt="Army of One Studio — Home">
+      </a>
+    </div>
+  </header>
+
+  <main id="main" class="notfound">
+    <div class="container">
+      <div class="window world--piter-egg">
+        <div class="window__art">
+          <img src="/assets/img/games/piter-and-egg/world-green-640.webp"
+               srcset="/assets/img/games/piter-and-egg/world-green-640.webp 640w, /assets/img/games/piter-and-egg/world-green-1280.webp 1280w"
+               sizes="(min-width: 1344px) 1280px, 100vw" width="1280" height="720" alt="">
+        </div>
+        <div class="window__inner notfound__inner">
+          <div class="notfound__media">
+            <img src="/assets/img/studio/mascot-180.webp" width="180" height="176" alt="">
+            <p class="notfound__code"><span class="visually-hidden">Error </span>404</p>
+          </div>
+          <div class="window__plate">
+            <h1>Lost your way?</h1>
+            <p>This page doesn't exist or may have moved.</p>
+            <p class="cluster">
+              <a class="btn btn--primary" href="/">Back to home</a>
+              <a class="btn btn--secondary" href="/piter-and-egg/">Explore Piter &amp; Egg</a>
+            </p>
+          </div>
+          <div class="window__plate" lang="pt-BR">
+            <h2>Perdeu o caminho?</h2>
+            <p>Esta página não existe ou pode ter mudado de endereço.</p>
+            <p class="cluster">
+              <a class="btn btn--primary" href="/pt-br/" hreflang="pt-BR">Voltar ao início</a>
+              <a class="btn btn--secondary" href="/pt-br/piter-and-egg/" hreflang="pt-BR">Conheça Piter &amp; Egg</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__bottom">
+        <p>© 2026 Army of One Studio.</p>
+        <p><a href="mailto:contact@armyofonestudio.com">contact@armyofonestudio.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

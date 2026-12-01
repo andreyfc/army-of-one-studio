@@ -1,0 +1,31 @@
+/* Piter & Egg – Adventure: game scope. Remaps semantic roles inside .world--piter-egg only;
+   the institutional frame never changes. Prehistoric font NOT used (license pending). */
+.world--piter-egg {
+  --pe-sky: #9DD372; --pe-sky-light: #E0E98A; --pe-sunset: #FEC6CE; --pe-night: #14162E;
+  --pe-ember: #552719; --pe-piter-blue: #2F6FD0; --pe-egg-orange: #F5A623;
+  --pe-wood: #7A4A22; --pe-wood-dark: #3B231C; --pe-gold: #E3B341; --pe-cloud: #FFFFFF;
+
+  --color-action: var(--pe-gold);
+  --color-action-hover: #E9C25E;
+  --color-on-action: var(--aos-ink-900);
+  --shadow-extrude-color: var(--pe-wood);
+  --window-bg: var(--pe-sky);
+  --font-display-game: var(--font-display);
+}
+.world--piter-egg[data-sky="light"] { --color-text: var(--pe-wood-dark); --color-link: var(--pe-wood-dark); }
+.world--piter-egg[data-sky="dark"] { --color-text: var(--pe-cloud); --window-bg: var(--pe-night); }
+
+/* Game button: gold with wood base — only valid inside the game scope */
+.world--piter-egg .btn--game {
+  --btn-bg: var(--color-action); --btn-fg: var(--color-on-action);
+  --btn-border: var(--color-action); --btn-shadow: var(--shadow-extrude);
+  margin-bottom: 4px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .world--piter-egg .btn--game:hover { --btn-bg: var(--color-action-hover); transform: translateY(-1px); }
+}
+.world--piter-egg .btn--game:active { transform: translateY(4px); --btn-shadow: none; }
+.world--piter-egg .btn--game:focus-visible { box-shadow: var(--btn-shadow), 0 0 0 7px var(--color-focus-inner); }
+
+.world--piter-egg .window__title { font-family: var(--font-display-game); font-weight: 700; }
+.world--piter-egg .window__plate .platform { border-color: var(--aos-text-muted); }
